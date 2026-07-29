@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "PowerShell(npx tsc --noEmit 2>&1)",
+      "Bash(git diff *)",
+      "Bash(ls -la demo/worlds/)",
+      "Bash(ls -la demo/cli/)",
+      "PowerShell(npx tsc --noEmit)",
+      "PowerShell(npm run *)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(cd \"D:\\\\\\\\Projects\\\\\\\\GalNext\")",
+      "PowerShell(npx tsc --noEmit; echo \"EXIT=$LASTEXITCODE\")"
+    ]
+  }
+}
